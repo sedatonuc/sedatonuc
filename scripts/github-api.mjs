@@ -1,3 +1,10 @@
+import {
+    validateProfile,
+    validateContributionCalendar,
+    isEligiblePublicRepository,
+    validateLanguageResponse
+} from "./data-validation.mjs";
+
 const API_URL = "https://api.github.com";
 
 export function createGitHubClient(token) {
@@ -14,6 +21,7 @@ export function createGitHubClient(token) {
                 "Content-Type": "application/json",
                 "X-GitHub-Api-Version": "2022-11-28"
             },
+            redirect: "error",
             signal: AbortSignal.timeout(30000)
         });
 
@@ -30,7 +38,7 @@ export function createGitHubClient(token) {
         );
 
         return {
-            login: profile.login,
+            login: validateProfile(profile, username).login,
             publicRepositories: profile.public_repos,
             followers: profile.followers,
             following: profile.following
@@ -93,6 +101,13 @@ export function createGitHubClient(token) {
                            day.date <= endDate)
             .sort((a, b) => a.date.localeCompare(b.date));
 
+        validateContributionCalendar(
+            collection,
+            days,
+            startDate,
+            endDate
+        );
+
         return {
             from: startDate,
             to: endDate,
@@ -120,13 +135,7 @@ export function createGitHubClient(token) {
             }
 
             for (const repository of repositories) {
-                if (
-                    repository.private !== false ||
-                    repository.fork ||
-                    repository.archived ||
-                    repository.name.toLowerCase() === username.toLowerCase() ||
-                    repository.owner?.login.toLowerCase() !== username.toLowerCase()
-                ) {
+                if (!isEligiblePublicRepository(repository, username)) {
                     continue;
                 }
 
@@ -138,7 +147,7 @@ export function createGitHubClient(token) {
 
                 repositoryCount++;
 
-                for (const [language, bytes] of Object.entries(languages)) {
+                for (const [language, bytes] of Object.entries(validateLanguageResponse(languages))) {
                     if (!Number.isSafeInteger(bytes) || bytes < 0) {
                         throw new Error("Invalid language byte count.");
                     }

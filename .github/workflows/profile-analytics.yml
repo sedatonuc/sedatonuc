@@ -5,31 +5,39 @@ on:
   schedule:
     - cron: "17 3 * * *"
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: profile-analytics
   cancel-in-progress: false
 
 jobs:
-  update-analytics:
+  generate-analytics:
     if: github.repository == 'sedatonuc/sedatonuc' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
+    permissions:
+      contents: read
+
     steps:
       - name: Checkout repository
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Configure Node.js
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "26.13.1"
           package-manager-cache: false
 
       - name: Run automated tests
         run: npm test
+
+      - name: Run SVG security regression tests
+        shell: pwsh
+        run: ./tests/svg-security.tests.ps1
 
       - name: Generate profile analytics
         env:
@@ -47,7 +55,111 @@ jobs:
             contribution-activity.svg \
             top-languages.svg
           do
-            test -s "assets/analytics/$file"
+            path="assets/analytics/$file"
+
+            test -f "$path"
+            test -s "$path"
+            test ! -L "$path"
+
+            if [ "$(wc -c < "$path")" -gt 262144 ]; then
+              echo "SVG file exceeds size limit."
+              exit 1
+            fi
+          done
+
+      - name: Validate SVG security before upload
+        shell: pwsh
+        run: ./scripts/validate-svg.ps1 -Directory assets/analytics
+
+      - name: Scan analytics for sensitive data
+        env:
+          PROFILE_ANALYTICS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/scan-secrets.mjs assets/analytics
+
+      - name: Upload validated analytics
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profile-analytics
+          path: |
+            assets/analytics/github-stats.svg
+            assets/analytics/development-consistency.svg
+            assets/analytics/contribution-activity.svg
+            assets/analytics/top-languages.svg
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true
+
+  publish-analytics:
+    needs: generate-analytics
+    if: github.repository == 'sedatonuc/sedatonuc' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: true
+
+      - name: Configure Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26.13.1"
+          package-manager-cache: false
+
+      - name: Download generated analytics
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-analytics
+          path: ${{ runner.temp }}/profile-analytics
+
+      - name: Validate downloaded SVG security
+        shell: pwsh
+        run: ./scripts/validate-svg.ps1 -Directory "$env:RUNNER_TEMP/profile-analytics"
+
+      - name: Scan downloaded analytics for sensitive data
+        shell: bash
+        run: node scripts/scan-secrets.mjs "$RUNNER_TEMP/profile-analytics"
+
+      - name: Verify and copy allowed files
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          source="$RUNNER_TEMP/profile-analytics"
+
+          expected=(
+            contribution-activity.svg
+            development-consistency.svg
+            github-stats.svg
+            top-languages.svg
+          )
+
+          actual="$(find "$source" -mindepth 1 -maxdepth 1 -printf '%f\n' | sort)"
+          allowed="$(printf '%s\n' "${expected[@]}" | sort)"
+
+          if [ "$actual" != "$allowed" ]; then
+            echo "Unexpected artifact file inventory."
+            exit 1
+          fi
+
+          for file in "${expected[@]}"; do
+            path="$source/$file"
+
+            test -f "$path"
+            test -s "$path"
+            test ! -L "$path"
+
+            if [ "$(wc -c < "$path")" -gt 262144 ]; then
+              echo "SVG file exceeds size limit."
+              exit 1
+            fi
+
+            cp -- "$path" "assets/analytics/$file"
           done
 
       - name: Commit updated analytics
