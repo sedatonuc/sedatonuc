@@ -1,12 +1,7 @@
-
-<h1 align="center">SEDAT ÖNÜÇ</h1>
-
 <p align="center">
-  <strong>Software Development & Architecture</strong>
-</p>
-
-<p align="center">
-  Engineering Reliable Business Solutions
+  <img src="./assets/banner.svg"
+       alt="Sedat Önüç — Software Development & Architecture"
+       width="100%"/>
 </p>
 
 <p align="center">
