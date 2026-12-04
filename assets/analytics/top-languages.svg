@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="800" height="220"
+        viewBox="0 0 800 220"
+        role="img" aria-label="Programming Languages">
+        <title>Programming Languages</title>
+        <rect x="0.5" y="0.5"
+            width="799" height="219"
+            rx="14" fill="#101827"
+            stroke="#263B55"/>
+
+
+        <text x="30" y="40"
+        fill="#60A5FA"
+        font-size="23"
+        font-weight="600"
+        text-anchor="start"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Programming Languages</text>
+
+        <text x="30" y="64"
+        fill="#94A3B8"
+        font-size="12"
+        font-weight="400"
+        text-anchor="start"
+        font-family="Segoe UI, Arial, sans-serif"
+        >PUBLIC REPOSITORY ANALYTICS</text>
+
+        <line x1="30" y1="82" x2="770" y2="82"
+            stroke="#263B55"/>
+
+
+            <text x="400" y="132"
+        fill="#CBD5E1"
+        font-size="16"
+        font-weight="500"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Public portfolio projects are being developed.</text>
+
+            <text x="400" y="160"
+        fill="#94A3B8"
+        font-size="13"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Language statistics will appear as projects are published.</text>
+
+            <text x="400" y="190"
+        fill="#94A3B8"
+        font-size="12"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Private repositories are excluded.</text>
+
+    </svg>

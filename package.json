@@ -1,0 +1,14 @@
+{
+  "name": "github-profile-analytics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated GitHub profile analytics and SVG generation.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "generate": "node scripts/generate-analytics.mjs"
+  }
+}

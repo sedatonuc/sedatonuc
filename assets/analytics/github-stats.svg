@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="800" height="340"
+        viewBox="0 0 800 340"
+        role="img" aria-label="GitHub Development Activity">
+        <title>GitHub Development Activity</title>
+        <rect x="0.5" y="0.5"
+            width="799" height="339"
+            rx="14" fill="#101827"
+            stroke="#263B55"/>
+
+        <text x="30" y="40"
+        fill="#60A5FA"
+        font-size="23"
+        font-weight="600"
+        text-anchor="start"
+        font-family="Segoe UI, Arial, sans-serif"
+        >GitHub Development Activity</text>
+        <text x="30" y="66"
+        fill="#94A3B8"
+        font-size="12"
+        font-weight="400"
+        text-anchor="start"
+        font-family="Segoe UI, Arial, sans-serif"
+        >ROLLING 365-DAY OVERVIEW</text>
+
+        <line x1="30" y1="85" x2="770" y2="85"
+            stroke="#263B55"/>
+
+
+            <text x="140" y="145"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >74</text>
+            <text x="140" y="172"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Total contributions</text>
+
+            <text x="400" y="145"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >66</text>
+            <text x="400" y="172"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Restricted contributions</text>
+
+            <text x="660" y="145"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >12</text>
+            <text x="660" y="172"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Active days</text>
+
+            <text x="140" y="245"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >1d</text>
+            <text x="140" y="272"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Current streak</text>
+
+            <text x="400" y="245"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >3d</text>
+            <text x="400" y="272"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Longest streak</text>
+
+            <text x="660" y="245"
+        fill="#60A5FA"
+        font-size="32"
+        font-weight="700"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >1</text>
+            <text x="660" y="272"
+        fill="#CBD5E1"
+        font-size="14"
+        font-weight="400"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Public repositories</text>
+
+
+        <line x1="30" y1="285" x2="770" y2="285"
+            stroke="#263B55"/>
+
+        <text x="30" y="316"
+        fill="#94A3B8"
+        font-size="12"
+        font-weight="400"
+        text-anchor="start"
+        font-family="Segoe UI, Arial, sans-serif"
+        >2025-12-05 - 2026-12-04</text>
+
+        <text x="770" y="316"
+        fill="#94A3B8"
+        font-size="12"
+        font-weight="400"
+        text-anchor="end"
+        font-family="Segoe UI, Arial, sans-serif"
+        >Automated Profile Analytics</text>
+
+    </svg>

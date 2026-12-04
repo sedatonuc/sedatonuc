@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.token
+.npmrc
+
+# Test and coverage output
+coverage/
+test-results/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -42,6 +42,34 @@ and business intelligence solutions.
 
 ---
 
+<!-- PROFILE-ANALYTICS:START -->
+
+## GitHub Activity & Statistics
+
+<p align="center">
+  <img src="./assets/analytics/github-stats.svg"
+       alt="GitHub development statistics for the last 365 days"
+       width="100%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/analytics/contribution-activity.svg"
+       alt="GitHub contribution activity over the last 365 days"
+       width="100%"/>
+</p>
+
+<p align="center">
+  <sub>
+    Automatically generated using GitHub APIs and GitHub Actions.
+    Statistics reflect GitHub-visible activity.
+  </sub>
+</p>
+
+<!-- PROFILE-ANALYTICS:END -->
+
+---
+
+
 ## Core Expertise
 
 - Full-Stack .NET Development
