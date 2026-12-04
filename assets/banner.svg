@@ -1,0 +1,112 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1600" height="448"
+     viewBox="0 0 1600 448"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Sedat Önüç — Software Development &amp; Architecture</title>
+  <desc id="description">Engineering Reliable Business Solutions</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f19"/>
+      <stop offset="55%" stop-color="#101d2e"/>
+      <stop offset="100%" stop-color="#142d47"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48"
+            fill="none"
+            stroke="#60a5fa"
+            stroke-width="0.7"
+            opacity="0.07"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect width="1600" height="448" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1600" height="448" fill="url(#background)"/>
+    <rect width="1600" height="448" fill="url(#grid)"/>
+
+    <g stroke="#60a5fa" stroke-width="1" opacity="0.1">
+      <path d="M1000 0L550 448"/>
+      <path d="M1060 0L610 448"/>
+      <path d="M1120 0L670 448"/>
+      <path d="M1180 0L730 448"/>
+      <path d="M1240 0L790 448"/>
+      <path d="M1300 0L850 448"/>
+      <path d="M1360 0L910 448"/>
+      <path d="M1420 0L970 448"/>
+      <path d="M1480 0L1030 448"/>
+      <path d="M1540 0L1090 448"/>
+      <path d="M1600 0L1150 448"/>
+      <path d="M1660 0L1210 448"/>
+      <path d="M1720 0L1270 448"/>
+    </g>
+
+    <rect x="70" y="74" width="6" height="288"
+          rx="3" fill="url(#accent)"/>
+
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="112" y="105"
+            font-size="21"
+            font-weight="500"
+            letter-spacing="4"
+            fill="#91b4d8">
+        SOFTWARE DEVELOPMENT &amp; ARCHITECTURE
+      </text>
+
+      <text x="105" y="213"
+            font-size="96"
+            font-weight="700"
+            letter-spacing="4"
+            fill="#f1f5f9">
+        SEDAT ÖNÜÇ
+      </text>
+
+      <text x="112" y="280"
+            font-size="34"
+            font-weight="400"
+            fill="#93c5fd">
+        Engineering Reliable Business Solutions
+      </text>
+
+      <path d="M112 312H1020"
+            stroke="#64748b"
+            stroke-width="1"
+            opacity="0.45"/>
+
+      <text x="112" y="354"
+            font-size="21"
+            letter-spacing="1.5"
+            fill="#94a3b8">
+        ENTERPRISE SOFTWARE / .NET / ON-PREMISES SYSTEMS
+      </text>
+    </g>
+
+    <g fill="none"
+       stroke="#60a5fa"
+       stroke-width="6"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       opacity="0.42">
+
+      <path d="M1288 133L1215 219L1288 305"/>
+      <path d="M1400 133L1473 219L1400 305"/>
+      <path d="M1375 105L1312 333"/>
+
+    </g>
+
+    <rect x="0" y="443" width="1600" height="5"
+          fill="url(#accent)"/>
+  </g>
+</svg>
