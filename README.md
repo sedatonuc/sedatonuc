@@ -1,9 +1,8 @@
 <p align="center">
   <img src="./assets/banner.svg"
-       alt="Sedat Önüç — Software Development & Architecture"
+       alt="Sedat Önüç — Software Engineering & Architecture"
        width="100%"/>
 </p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/sedat-onuc">
     <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
