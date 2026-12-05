@@ -33,7 +33,7 @@
         font-weight="700"
         text-anchor="middle"
         font-family="Segoe UI, Arial, sans-serif"
-        >78</text>
+        >82</text>
             <text x="140" y="172"
         fill="#CBD5E1"
         font-size="14"
@@ -48,7 +48,7 @@
         font-weight="700"
         text-anchor="middle"
         font-family="Segoe UI, Arial, sans-serif"
-        >66</text>
+        >70</text>
             <text x="400" y="172"
         fill="#CBD5E1"
         font-size="14"
@@ -63,7 +63,7 @@
         font-weight="700"
         text-anchor="middle"
         font-family="Segoe UI, Arial, sans-serif"
-        >12</text>
+        >13</text>
             <text x="660" y="172"
         fill="#CBD5E1"
         font-size="14"
@@ -78,7 +78,7 @@
         font-weight="700"
         text-anchor="middle"
         font-family="Segoe UI, Arial, sans-serif"
-        >1d</text>
+        >2d</text>
             <text x="140" y="272"
         fill="#CBD5E1"
         font-size="14"
@@ -127,7 +127,7 @@
         font-weight="400"
         text-anchor="start"
         font-family="Segoe UI, Arial, sans-serif"
-        >2025-12-05 - 2026-12-04</text>
+        >2025-12-06 - 2026-12-05</text>
 
         <text x="770" y="316"
         fill="#94A3B8"
