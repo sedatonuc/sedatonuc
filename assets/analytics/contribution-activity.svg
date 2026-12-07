@@ -127,12 +127,6 @@
         >Fri</text>
 
 
-            <rect x="60" y="105"
-                width="11" height="12" rx="2"
-                fill="#1E293B">
-                <title>2025-12-07: 0 contributions</title>
-            </rect>
-
             <rect x="60" y="120"
                 width="11" height="12" rx="2"
                 fill="#1E293B">
@@ -2313,8 +2307,14 @@
 
             <rect x="736" y="105"
                 width="11" height="12" rx="2"
-                fill="#1E3A5F">
-                <title>2026-12-06: 4 contributions</title>
+                fill="#1D4ED8">
+                <title>2026-12-06: 7 contributions</title>
+            </rect>
+
+            <rect x="736" y="120"
+                width="11" height="12" rx="2"
+                fill="#1E293B">
+                <title>2026-12-07: 0 contributions</title>
             </rect>
 
 
@@ -2327,7 +2327,7 @@
         font-weight="400"
         text-anchor="start"
         font-family="Segoe UI, Arial, sans-serif"
-        >86 contributions</text>
+        >89 contributions</text>
 
         <text x="620" y="248"
         fill="#94A3B8"
