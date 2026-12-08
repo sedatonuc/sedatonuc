@@ -127,12 +127,6 @@
         >Fri</text>
 
 
-            <rect x="60" y="120"
-                width="11" height="12" rx="2"
-                fill="#1E293B">
-                <title>2025-12-08: 0 contributions</title>
-            </rect>
-
             <rect x="60" y="135"
                 width="11" height="12" rx="2"
                 fill="#1E293B">
@@ -2315,6 +2309,12 @@
                 width="11" height="12" rx="2"
                 fill="#1E293B">
                 <title>2026-12-07: 0 contributions</title>
+            </rect>
+
+            <rect x="736" y="135"
+                width="11" height="12" rx="2"
+                fill="#1E293B">
+                <title>2026-12-08: 0 contributions</title>
             </rect>
 
 
